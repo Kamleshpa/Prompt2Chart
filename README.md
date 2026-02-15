@@ -2,6 +2,14 @@
 
 Chat-based analytics dashboard where users ask questions in natural language, the app generates SQL, runs it on CSV data using DuckDB, and renders charts with Apache ECharts.
 
+## Demo
+
+### Chat to Chart and Pin
+![Chat to Chart and Pin](docs/demo-chat-to-chart-and-pin.gif)
+
+### Dataset Switching
+![Dataset Switching](docs/demo-dataset-switch.gif)
+
 ## What You Get
 
 - Natural language analytics via chat
