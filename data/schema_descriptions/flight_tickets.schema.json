@@ -1,0 +1,44 @@
+{
+  "columns": {
+    "ticket_id": {
+      "description": "Unique identifier for each purchased flight ticket transaction record.",
+      "semantic_tags": ["identifier", "ticket", "transaction"]
+    },
+    "customer_id": {
+      "description": "Unique identifier representing the customer who purchased the ticket.",
+      "semantic_tags": ["identifier", "customer", "person"]
+    },
+    "purchase_date": {
+      "description": "Calendar date when the customer completed ticket purchase successfully.",
+      "semantic_tags": ["date", "purchase", "event_time"]
+    },
+    "departure_date": {
+      "description": "Scheduled date when traveler departs from origin airport location.",
+      "semantic_tags": ["date", "travel", "departure"]
+    },
+    "origin_city": {
+      "description": "City from which the traveler begins outbound journey segment.",
+      "semantic_tags": ["location", "origin", "departure"]
+    },
+    "destination_city": {
+      "description": "City where the traveler is expected to arrive finally.",
+      "semantic_tags": ["location", "destination", "arrival"]
+    },
+    "destination_state": {
+      "description": "State or province of the final ticketed destination city.",
+      "semantic_tags": ["location", "destination", "region"]
+    },
+    "destination_country": {
+      "description": "Country containing the destination airport for purchased ticket itinerary.",
+      "semantic_tags": ["location", "destination", "country"]
+    },
+    "ticket_price": {
+      "description": "Final paid ticket amount before any downstream accounting adjustments.",
+      "semantic_tags": ["amount", "price", "revenue", "sales"]
+    },
+    "airline": {
+      "description": "Airline carrier operating the purchased itinerary for this ticket.",
+      "semantic_tags": ["carrier", "airline", "provider"]
+    }
+  }
+}

@@ -1,0 +1,292 @@
+:root {
+  color-scheme: light dark;
+  --bg: #0b1020;
+  --panel: #121a31;
+  --border: #2f3a63;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #60a5fa;
+  --ok: #22c55e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.header h1 {
+  margin: 0 0 0.25rem;
+}
+
+.header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.dataset-row {
+  margin-top: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.dataset-row label {
+  color: var(--muted);
+}
+
+.dataset-row select {
+  padding: 0.4rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #0d152c;
+  color: var(--text);
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.panel {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 1rem;
+  min-height: 420px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.messages {
+  min-height: 280px;
+  max-height: 560px;
+  overflow: auto;
+  padding-right: 0.5rem;
+}
+
+.msg {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.msg.user {
+  border-color: #4b5d92;
+}
+
+.msg .role {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.msg .text {
+  margin-top: 0.25rem;
+}
+
+.chat-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #0d152c;
+  color: var(--text);
+}
+
+.chat-form button,
+.pin-btn {
+  border: 1px solid #4160b8;
+  background: #193275;
+  color: white;
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  cursor: pointer;
+}
+
+.chat-form button:hover,
+.pin-btn:hover {
+  background: #27439a;
+}
+
+.cards {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.cards.dashboard-grid {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-auto-rows: 28px;
+  gap: 0.6rem;
+  min-height: 420px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: #101933;
+}
+
+.pinned-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  user-select: none;
+}
+
+.pinned-card.dragging {
+  outline: 1px dashed #5f87ff;
+}
+
+.card h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.chart {
+  min-height: 220px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.25rem;
+}
+
+.pinned-card .chart {
+  min-height: 0;
+  flex: 1;
+}
+
+.chart-canvas {
+  width: 100%;
+  height: 220px;
+}
+
+.pinned-card .chart-canvas {
+  height: 100%;
+  min-height: 150px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.controls-row {
+  gap: 0.35rem;
+}
+
+.controls-left {
+  display: flex;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+
+.mini-btn {
+  border: 1px solid #4160b8;
+  background: #193275;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.2rem 0.45rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.mini-btn:hover {
+  background: #27439a;
+}
+
+.danger-btn {
+  border-color: #8b2a2a;
+  background: #5f1c1c;
+}
+
+.danger-btn:hover {
+  background: #7c2323;
+}
+
+.pinned-toolbar {
+  margin-bottom: 0.45rem;
+}
+
+.drag-handle {
+  cursor: grab;
+  border: 1px dashed #4160b8;
+  border-radius: 6px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  color: #c5d7ff;
+}
+
+.drag-handle:active {
+  cursor: grabbing;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.size-chip {
+  font-size: 0.72rem;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.15rem 0.35rem;
+}
+
+.resize-handle {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  right: 6px;
+  bottom: 6px;
+  border-right: 2px solid #7fa3ff;
+  border-bottom: 2px solid #7fa3ff;
+  border-radius: 2px;
+  cursor: nwse-resize;
+  opacity: 0.85;
+}
+
+.ok {
+  color: var(--ok);
+  font-size: 0.85rem;
+}
+
+.error {
+  color: #f87171;
+}
+
+@media (max-width: 1050px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

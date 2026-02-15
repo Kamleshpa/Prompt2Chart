@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Dashboard</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>AI-Powered Dashboard</h1>
+      <p>Ask analytics questions and pin generated charts.</p>
+      <div class="dataset-row">
+        <label for="dataset-select">Dataset</label>
+        <select id="dataset-select"></select>
+        <span id="llm-status" class="meta"></span>
+      </div>
+      <div id="schema-summary" class="meta"></div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Chat Analyst</h2>
+        <div id="messages" class="messages"></div>
+        <form id="chat-form" class="chat-form">
+          <input
+            id="prompt"
+            type="text"
+            placeholder="Example: show me trend of number of customers buying flight tickets to hawaii in last 1 year"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Pinned Dashboard</h2>
+        <div id="pinned-charts" class="cards"></div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

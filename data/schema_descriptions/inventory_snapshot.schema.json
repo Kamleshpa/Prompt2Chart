@@ -1,0 +1,36 @@
+{
+  "columns": {
+    "sku": {
+      "description": "Stock keeping unit identifier for each inventory catalog item.",
+      "semantic_tags": ["identifier", "sku", "product"]
+    },
+    "snapshot_date": {
+      "description": "Date when this inventory quantity snapshot was captured operationally.",
+      "semantic_tags": ["date", "snapshot", "inventory"]
+    },
+    "warehouse": {
+      "description": "Warehouse location currently holding recorded inventory stock quantities.",
+      "semantic_tags": ["location", "warehouse", "storage"]
+    },
+    "category": {
+      "description": "Product category classification used for inventory reporting and planning.",
+      "semantic_tags": ["dimension", "category", "product"]
+    },
+    "on_hand_qty": {
+      "description": "Current physical quantity available on shelves at snapshot time.",
+      "semantic_tags": ["quantity", "stock", "available"]
+    },
+    "reserved_qty": {
+      "description": "Quantity already reserved for orders and unavailable for allocation.",
+      "semantic_tags": ["quantity", "reserved", "orders"]
+    },
+    "reorder_point": {
+      "description": "Threshold quantity that triggers replenishment purchase for stock item.",
+      "semantic_tags": ["threshold", "replenishment", "inventory"]
+    },
+    "unit_cost": {
+      "description": "Estimated per-unit procurement cost used for inventory valuation analytics.",
+      "semantic_tags": ["amount", "cost", "valuation"]
+    }
+  }
+}

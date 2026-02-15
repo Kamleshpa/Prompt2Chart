@@ -1,0 +1,40 @@
+{
+  "columns": {
+    "order_id": {
+      "description": "Unique order identifier assigned at checkout for sales transaction.",
+      "semantic_tags": ["identifier", "order", "transaction"]
+    },
+    "order_date": {
+      "description": "Date when customer order was placed and recorded in system.",
+      "semantic_tags": ["date", "order", "event_time"]
+    },
+    "store_region": {
+      "description": "Geographic sales region responsible for fulfilling the customer order.",
+      "semantic_tags": ["location", "region", "store"]
+    },
+    "category": {
+      "description": "Merchandise category grouping products sold within each customer order.",
+      "semantic_tags": ["dimension", "category", "product"]
+    },
+    "product_name": {
+      "description": "Human-readable product name purchased in the associated order line.",
+      "semantic_tags": ["product", "item", "name"]
+    },
+    "units_sold": {
+      "description": "Number of product units sold in the transaction record.",
+      "semantic_tags": ["quantity", "units", "sales"]
+    },
+    "unit_price": {
+      "description": "Price per single unit before applying discount in order.",
+      "semantic_tags": ["amount", "price", "unit"]
+    },
+    "discount": {
+      "description": "Discount ratio applied to product pricing for this order.",
+      "semantic_tags": ["discount", "ratio", "promotion"]
+    },
+    "gross_sales": {
+      "description": "Total sales amount after discounts for the recorded order.",
+      "semantic_tags": ["amount", "sales", "revenue"]
+    }
+  }
+}
